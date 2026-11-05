@@ -22,7 +22,17 @@ export const config = {
 	playStoreUrl: '',
 
 	/** Shown on the privacy page. */
-	contactEmail: ''
+	contactEmail: '',
+
+	/** The credit line in the footer. */
+	creator: {
+		name: 'Ahmad Pandaog Aquino',
+		links: [
+			{ label: 'GitHub', href: 'https://github.com/zxcoding123' },
+			{ label: 'LinkedIn', href: 'https://www.linkedin.com/in/ahmad-aquino-34b318243/' },
+			{ label: 'Facebook', href: 'https://www.facebook.com/profile.php?id=61578428396600' }
+		]
+	}
 };
 
 export const isLive = Boolean(config.appStoreUrl || config.playStoreUrl);

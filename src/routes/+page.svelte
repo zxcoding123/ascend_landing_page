@@ -257,6 +257,14 @@
 		<a class="brand" href="/"><Logo size={24} />Ascend</a>
 		<p>A training tool, not medical advice. Check with a professional if you have an injury.</p>
 		<a href="/privacy">Privacy</a>
+		<div class="credit">
+			<p>Made by <b>{config.creator.name}</b></p>
+			<ul>
+				{#each config.creator.links as link (link.href)}
+					<li><a href={link.href} target="_blank" rel="me noopener">{link.label}</a></li>
+				{/each}
+			</ul>
+		</div>
 	</div>
 </footer>
 
@@ -562,7 +570,36 @@
 		font-size: 1.0625rem;
 	}
 
-	.foot > a:last-child {
+	.foot > a:not(.brand) {
+		color: var(--muted);
+	}
+
+	.credit {
+		flex-basis: 100%;
+		display: flex;
+		flex-wrap: wrap;
+		align-items: center;
+		justify-content: space-between;
+		gap: 0 2rem;
+		padding-top: 0.75rem;
+		border-top: 1px solid var(--line);
+	}
+
+	.credit b {
+		color: var(--text);
+		font-weight: 600;
+	}
+
+	.credit ul {
+		display: flex;
+		flex-wrap: wrap;
+		gap: 0 1.25rem;
+	}
+
+	.credit a {
+		display: inline-flex;
+		align-items: center;
+		min-height: 2.75rem;
 		color: var(--muted);
 	}
 
