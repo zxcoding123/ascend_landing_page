@@ -3,6 +3,11 @@
 Marketing site for the Ascend calisthenics app. Built with SvelteKit and prerendered to plain
 static HTML, so it can be hosted anywhere (Cloudflare Pages, Netlify, Vercel, GitHub Pages).
 
+## Getting started
+
+You need Node.js 22.17 or newer. SvelteKit requires it and `.npmrc` sets `engine-strict`, so
+`npm install` fails on older versions.
+
 ```sh
 npm install
 npm run dev      # local dev server
@@ -10,6 +15,40 @@ npm run check    # type-check
 npm run build    # writes the static site to build/
 npm run preview  # serves the production build locally
 ```
+
+## Tech stack
+
+- [SvelteKit](https://svelte.dev/docs/kit) with Svelte 5 runes and TypeScript
+- [`adapter-static`](https://svelte.dev/docs/kit/adapter-static), configured in
+  [vite.config.ts](vite.config.ts) (there is no `svelte.config.js`)
+- Inter and Outfit variable fonts, self-hosted through Fontsource
+- No backend and no tracking scripts: the waitlist form posts straight to your email tool
+
+## Project structure
+
+```text
+src/
+  app.html              HTML shell
+  app.css               Global styles and design tokens
+  lib/
+    config.ts           Launch settings and ad headlines
+    components/         Page sections and shared UI
+    tracks.ts           Skill catalog (from the app)
+    steps.ts            Progression steps (generated from the app)
+    figure.ts           Athlete figure drawing (port from the app)
+    moves.ts            Hero and demo animations (port from the app)
+    stress.ts           Joint stress rules (port from the app)
+  routes/
+    +page.svelte        Landing page, including the FAQ and page metadata
+    privacy/            Privacy policy
+static/                 Icons, share image, robots.txt and app screenshots
+```
+
+## Deploying
+
+Run `npm run build` and upload `build/` to any static host. Serve it from the root of a domain:
+links such as `/privacy` are absolute, so a subpath like `username.github.io/ascend` won't work
+without setting a base path.
 
 ## Before you launch
 
@@ -43,7 +82,7 @@ Then:
 | `?skill=one-arm-pull-up` | Get the one-arm pull-up. Keep your elbows. |
 | `?skill=human-flag` | Get the human flag. Keep your shoulders. |
 
-With no `?skill=`, the hero cycles through the planche, front lever, muscle-up and handstand. Links for those four also lock the animation to that skill. Edit the list in `src/lib/config.ts`.
+With no `?skill=`, the hero cycles through the planche, front lever, muscle-up and handstand. Links for those four also lock the animation to that skill. Edit the headlines in `src/lib/config.ts` and the animated skills in `heroSkills` in `src/lib/moves.ts`.
 
 **See which ad worked.** `utm_source`, `utm_medium`, `utm_campaign`, `utm_content` and `skill` from
 the link are sent along with each sign-up, plus `platform` (android or ios), which shows you how
