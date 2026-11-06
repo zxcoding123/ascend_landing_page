@@ -1102,8 +1102,54 @@
 			opacity: 1;
 		}
 
+		/* The side rail would push every rule off the centre line. */
+		.steps {
+			padding-left: 0;
+		}
+
+		.line,
 		.node {
-			top: 3.1rem;
+			display: none;
+		}
+
+		.step {
+			justify-items: center;
+		}
+
+		blockquote {
+			margin-inline: auto;
+			padding: 0.75rem 0 0;
+			border-top: 2px solid var(--tone);
+			border-left: 0;
+		}
+
+		.viz {
+			width: 100%;
+			margin-inline: auto;
+		}
+
+		.key {
+			justify-content: center;
+		}
+
+		.prep-grid {
+			grid-template-columns: minmax(0, 1fr);
+			justify-items: center;
+		}
+
+		/* The checklist reads as a list: centred as a block, left-aligned inside. */
+		.drills {
+			text-align: left;
+		}
+
+		/* The first three bars stop under the ceiling, so its label can sit mid-line
+		   and the bars no longer need a gutter on the right. */
+		.chart {
+			padding-right: 0;
+		}
+
+		.limit span {
+			left: 0;
 		}
 
 		.inline-phone {
@@ -1132,14 +1178,6 @@
 	}
 
 	@media (max-width: 420px) {
-		.prep-grid {
-			grid-template-columns: minmax(0, 1fr);
-		}
-
-		.clock {
-			justify-self: center;
-		}
-
 		.slots li {
 			padding: 0.5rem;
 			font-size: 0.8125rem;

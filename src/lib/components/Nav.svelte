@@ -296,6 +296,7 @@
 	.menu nav a {
 		display: flex;
 		align-items: center;
+		justify-content: center;
 		min-height: 3rem;
 		padding-inline: 0.75rem;
 		border-radius: 0.75rem;

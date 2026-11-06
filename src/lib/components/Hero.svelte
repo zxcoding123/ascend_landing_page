@@ -740,6 +740,12 @@
 			padding-block: calc(var(--nav-h) + 1.75rem) 2.75rem;
 		}
 
+		/* Shrink-wrapped so each line's gradient spans its text, not the full width. */
+		.top,
+		h1 {
+			justify-items: center;
+		}
+
 		.stage {
 			margin-inline: -1rem;
 			margin-right: -1rem;
@@ -804,6 +810,7 @@
 
 		.promises {
 			order: 4;
+			justify-content: center;
 		}
 	}
 </style>

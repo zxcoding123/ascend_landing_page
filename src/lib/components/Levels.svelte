@@ -216,24 +216,32 @@
 		}
 	}
 
-	@media (max-width: 520px) {
+	/* Each athlete stands centred on top of its card, with no staircase indent. */
+	@media (max-width: 900px) {
+		.head {
+			justify-items: center;
+			margin-inline: auto;
+		}
+
 		.stairs > li {
-			grid-template-columns: minmax(0, 1fr) 5.5rem;
-			align-items: start;
-			padding-left: calc(var(--i) * 0.5rem);
+			grid-template-columns: minmax(0, 1fr);
+			padding-left: 0;
 		}
 
 		.athlete {
-			width: 5.5rem;
-			margin-top: 0.5rem;
-		}
-
-		.text {
-			padding-right: 4.5rem;
+			grid-column: 1;
+			grid-row: 1;
+			margin-inline: auto;
 		}
 
 		.step {
-			padding-right: 1.25rem;
+			grid-column: 1;
+			grid-row: 2;
+			padding-inline: 1.25rem;
+		}
+
+		.step ul li {
+			justify-content: center;
 		}
 	}
 </style>

@@ -176,6 +176,18 @@ input {
 	cursor: progress;
 }
 
+/* Phones and small tablets: the whole page sits on one centre line. Components
+   handle their own rows, and data that must stay left-aligned opts back out. */
+@media (max-width: 900px) {
+	body {
+		text-align: center;
+	}
+
+	.lede {
+		margin-inline: auto;
+	}
+}
+
 @media (prefers-reduced-motion: no-preference) {
 	html {
 		scroll-behavior: smooth;

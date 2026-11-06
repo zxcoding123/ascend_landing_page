@@ -265,4 +265,31 @@
 		flex-wrap: wrap;
 		gap: 0.75rem;
 	}
+
+	@media (max-width: 900px) {
+		form,
+		.done,
+		.pending {
+			width: 100%;
+			margin-inline: auto;
+		}
+
+		.platform,
+		.stores {
+			justify-content: center;
+		}
+
+		.platform legend {
+			margin-right: 0;
+		}
+
+		.pending {
+			flex-direction: column;
+			align-items: center;
+		}
+
+		.dot {
+			margin-top: 0;
+		}
+	}
 </style>

@@ -83,4 +83,10 @@
 		color: var(--subtle);
 		font-size: 0.9375rem;
 	}
+
+	@media (max-width: 900px) {
+		.brand {
+			justify-self: center;
+		}
+	}
 </style>

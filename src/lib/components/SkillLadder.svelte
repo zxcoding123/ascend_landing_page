@@ -680,6 +680,7 @@
 			linear-gradient(180deg, #070d1b, #0b1324);
 		font-size: calc(14 * var(--px));
 		line-height: 1.3;
+		text-align: left;
 		overflow: hidden;
 	}
 
@@ -905,6 +906,20 @@
 		}
 	}
 
+	@media (max-width: 900px) {
+		.facts,
+		.chips,
+		.meta,
+		.cues,
+		.legend {
+			justify-content: center;
+		}
+
+		.tabs {
+			justify-self: center;
+		}
+	}
+
 	@media (max-width: 960px) {
 		.explorer {
 			grid-template-columns: minmax(0, 1fr);
@@ -934,10 +949,16 @@
 
 	/* On narrow screens the climb runs bottom to top. */
 	@media (max-width: 760px) {
+		/* The ladder is centred as a block, so labels still start beside their nodes.
+		   Fit-content sizing needs the inline-size containment off. */
 		.climb {
+			container-type: normal;
 			display: flex;
 			flex-direction: column-reverse;
+			width: fit-content;
+			max-width: 100%;
 			height: auto;
+			margin-inline: auto;
 		}
 
 		.climb > li {
@@ -975,7 +996,7 @@
 
 		.target {
 			grid-auto-flow: column;
-			justify-content: start;
+			justify-content: center;
 			align-items: baseline;
 			gap: 0.5rem;
 		}

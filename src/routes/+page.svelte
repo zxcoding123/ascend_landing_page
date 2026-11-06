@@ -612,6 +612,54 @@
 		.facts ul {
 			grid-template-columns: repeat(2, minmax(0, 1fr));
 		}
+
+		.head {
+			justify-items: center;
+			margin-inline: auto;
+		}
+
+		.inline-cta {
+			justify-content: center;
+		}
+
+		/* Flex rather than grid, so a short last row centres too. */
+		.perks {
+			display: flex;
+			flex-wrap: wrap;
+			justify-content: center;
+		}
+
+		.perks li {
+			flex: 0 1 13rem;
+		}
+
+		/* A blank slot opposite the toggle keeps the question on the centre line. */
+		summary::before {
+			content: '';
+			flex: 0 0 1rem;
+		}
+
+		summary::after {
+			flex: 0 0 1rem;
+		}
+
+		details p {
+			margin-inline: auto;
+		}
+
+		.foot {
+			flex-direction: column;
+		}
+
+		.credit {
+			flex-basis: auto;
+			justify-content: center;
+			width: 100%;
+		}
+
+		.credit ul {
+			justify-content: center;
+		}
 	}
 
 	@media (max-width: 520px) {
@@ -630,6 +678,10 @@
 
 		.demos ul {
 			grid-template-columns: repeat(2, minmax(0, 1fr));
+		}
+
+		.perks li {
+			flex-basis: 100%;
 		}
 	}
 </style>

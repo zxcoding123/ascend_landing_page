@@ -332,6 +332,22 @@
 		font-weight: 600;
 	}
 
+	@media (max-width: 900px) {
+		legend {
+			margin-inline: auto;
+		}
+
+		.chips,
+		.slots {
+			justify-content: center;
+		}
+
+		/* Row labels line up with their bars. */
+		.name {
+			text-align: left;
+		}
+	}
+
 	@media (max-width: 860px) {
 		.checker {
 			grid-template-columns: minmax(0, 1fr);
