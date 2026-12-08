@@ -19,7 +19,8 @@
 	<h2>The app</h2>
 	<p>
 		Ascend doesn't have accounts and doesn't send your training data anywhere. Your level, workouts,
-		routines and reminders are stored on your phone. Deleting the app deletes them.
+		routines and reminders are stored on your phone. Deleting the app deletes them. If you export a
+		backup, the file goes only where you choose to save or share it.
 	</p>
 	<p>
 		The app contains no ads or third-party analytics. If you allow notifications, reminders are

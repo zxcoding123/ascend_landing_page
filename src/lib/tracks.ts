@@ -192,6 +192,41 @@ export const tracks: Track[] = [
 		"straightArm": false
 	},
 	{
+		"id": "typewriter_pullup",
+		"name": "Typewriter Pull-up",
+		"category": "pull",
+		"tagline": "Wide pulls and side-to-side slides — the bridge toward one-arm strength.",
+		"steps": [
+			"Wide-Grip Pull-up",
+			"Partial Typewriter",
+			"Typewriter Pull-up"
+		],
+		"stress": {
+			"elbows": 3,
+			"bicepsTendon": 2,
+			"shoulders": 2
+		},
+		"straightArm": false
+	},
+	{
+		"id": "l_sit_pullup",
+		"name": "L-Sit Pull-up",
+		"category": "pull",
+		"tagline": "Strict pulling with your legs locked out — pull-up strength meets compression.",
+		"steps": [
+			"L-Hang",
+			"Tuck Pull-up",
+			"L-Sit Pull-up"
+		],
+		"stress": {
+			"elbows": 2,
+			"bicepsTendon": 1,
+			"shoulders": 1,
+			"core": 2
+		},
+		"straightArm": false
+	},
+	{
 		"id": "l_sit",
 		"name": "L-Sit → V-Sit",
 		"category": "coreLegs",
@@ -219,6 +254,75 @@ export const tracks: Track[] = [
 			"Bulgarian Split Squat",
 			"Box Pistol Squat",
 			"Pistol Squat"
+		],
+		"stress": {
+			"knees": 2,
+			"lowerBack": 1
+		},
+		"straightArm": false
+	},
+	{
+		"id": "dragon_flag",
+		"name": "Dragon Flag",
+		"category": "coreLegs",
+		"tagline": "Full-body tension pivoting on your shoulders off a bench.",
+		"steps": [
+			"Lying Leg Raise",
+			"Tuck Dragon Flag",
+			"Straddle Dragon Flag",
+			"Dragon Flag Negative",
+			"Dragon Flag"
+		],
+		"stress": {
+			"core": 3,
+			"lowerBack": 2,
+			"shoulders": 1
+		},
+		"straightArm": false
+	},
+	{
+		"id": "toes_to_bar",
+		"name": "Toes-to-Bar",
+		"category": "coreLegs",
+		"tagline": "Hanging core strength, from knee raises to windshield wipers.",
+		"steps": [
+			"Hanging Knee Raise",
+			"Hanging Leg Raise",
+			"Toes-to-Bar",
+			"Windshield Wiper"
+		],
+		"stress": {
+			"core": 3,
+			"shoulders": 1
+		},
+		"straightArm": false
+	},
+	{
+		"id": "shrimp_squat",
+		"name": "Shrimp Squat",
+		"category": "coreLegs",
+		"tagline": "Knee-dominant single-leg strength with the back leg tucked behind.",
+		"steps": [
+			"Assisted Shrimp Squat",
+			"Beginner Shrimp Squat",
+			"Shrimp Squat",
+			"Advanced Shrimp Squat"
+		],
+		"stress": {
+			"knees": 3
+		},
+		"straightArm": false
+	},
+	{
+		"id": "nordic_curl",
+		"name": "Nordic Curl",
+		"category": "coreLegs",
+		"tagline": "Bulletproof hamstrings, from glute bridges to full Nordics.",
+		"steps": [
+			"Single-Leg Glute Bridge",
+			"Slider Leg Curl",
+			"Nordic Negative",
+			"Nordic Curl"
 		],
 		"stress": {
 			"knees": 2,
@@ -348,5 +452,42 @@ export const tracks: Track[] = [
 			"bicepsTendon": 2
 		},
 		"straightArm": true
+	},
+	{
+		"id": "elbow_lever",
+		"name": "Elbow Lever",
+		"category": "statics",
+		"tagline": "The friendliest first static: balance on your hands with elbows in your hips.",
+		"steps": [
+			"Crow Pose",
+			"Elbow Lever Lean",
+			"Tuck Elbow Lever",
+			"Elbow Lever"
+		],
+		"stress": {
+			"wrists": 3,
+			"elbows": 2,
+			"core": 2
+		},
+		"straightArm": false
+	},
+	{
+		"id": "ninety_degree_hold",
+		"name": "90° Hold",
+		"category": "statics",
+		"tagline": "A bent-arm planche at 90° elbows — the bottom of a freestanding HSPU, held.",
+		"steps": [
+			"Wall-Supported 90° Hold",
+			"Tuck 90° Hold",
+			"Straddle 90° Hold",
+			"90° Hold"
+		],
+		"stress": {
+			"wrists": 3,
+			"anteriorDelts": 3,
+			"elbows": 3,
+			"shoulders": 3
+		},
+		"straightArm": false
 	}
 ];

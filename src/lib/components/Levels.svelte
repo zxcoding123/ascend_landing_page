@@ -40,8 +40,9 @@
 		<p class="eyebrow">Your level</p>
 		<h2>Start where you actually are.</h2>
 		<p class="lede">
-			Pick your level the first time you open Ascend. It sets what’s open from day one, and you can
-			change it anytime.
+			Pick your level the first time you open Ascend, or take a short placement test of push-ups,
+			pull-ups, dips and holds and let it recommend one. Your level sets what’s open from day one,
+			and you can change it anytime.
 		</p>
 	</div>
 

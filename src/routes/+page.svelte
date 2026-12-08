@@ -15,7 +15,7 @@
 
 	const title = 'Ascend: calisthenics skill progressions that protect your joints';
 	const description =
-		'Free calisthenics app for Android, with iOS coming soon. 17 skill progressions, from your first hang to the planche and front lever, with built-in deloads, joint prep and overload warnings.';
+		'Free calisthenics app for Android, with iOS coming soon. 25 skill progressions, from your first hang to the planche and front lever, with built-in deloads, joint prep and overload warnings.';
 
 	// Mobile sign-up bar: shown once the hero form has scrolled away, hidden
 	// whenever a form is on screen.
@@ -33,11 +33,14 @@
 	});
 
 	const session = [
-				['Timers that keep up', 'Hold, rest and interval timers with sound cues, and the screen stays awake.'],
+		['Timers that keep up', 'Hold, rest and interval timers with beeps and a voice that calls out the countdown and what’s next. The screen stays awake.'],
 		['A next session, picked for you', 'Quick Start rotates to the skill you trained least recently.'],
-		['Effort logging', 'Rate each set from RPE 6 to 10. Ascend uses it to spot building fatigue.'],
+		['Targets that build on last time', 'Rate each set from RPE 6 to 10. Easy last time? Your target goes up. Hard? You repeat it. Ascend also uses your ratings to spot building fatigue.'],
 		['18 ready-made programs', 'From Beginner Foundation to Road to Planche, with EMOM and AMRAP finishers.'],
-		['Your own routines', 'Build custom sessions and set reminders for your training days.']
+		['Your own routines', 'Build custom sessions and set reminders for your training days.'],
+		['XP, levels and achievements', 'Earn XP for sets, mastered steps and personal bests. Climb from Rookie to Legend and unlock 28 achievements.'],
+		['Progress you can see', 'Charts of your best set over time on every skill and exercise, with the mastery target marked.'],
+		['A coach on every page', 'A rotating coach tip on Home, plus tips and tricks for every skill.']
 	];
 
 	const faqs = [
@@ -47,7 +50,7 @@
 		],
 		[
 			'Do I need an account?',
-			'No. There is no sign-up in the app. Your training history stays on your phone, and Ascend works offline.'
+			'No. There is no sign-up in the app. Your training history stays on your phone, and Ascend works offline. You can export a backup file at any time and restore it on a new phone.'
 		],
 		[
 			'Is it good for complete beginners?',
@@ -59,7 +62,7 @@
 		],
 		[
 			'I’m already strong. Do I have to start from zero?',
-			'No. Pick your level and everything below it counts as mastered. You can change your level at any time.'
+			'No. Pick your level, or take the short placement test and Ascend recommends one. Everything below your level counts as mastered. If a step turns out too hard, step back to the one before. Ascend also steps you back on its own when your logged sets fall well short.'
 		],
 		[
 			'Can I skip ahead to a locked step?',
@@ -126,8 +129,8 @@
 
 	<section class="facts" aria-label="What’s inside">
 		<ul class="wrap">
-			<li><b>17</b> skills to work toward</li>
-			<li><b>106</b> exercises with animated demos</li>
+			<li><b>25</b> skills to work toward</li>
+			<li><b>133</b> exercises with animated demos</li>
 			<li><b>18</b> ready-made programs</li>
 			<li><b>0</b> paywalls</li>
 		</ul>
@@ -173,7 +176,9 @@
 				<p class="eyebrow">The skill tree</p>
 				<h2>Every big skill is a ladder of smaller ones.</h2>
 				<p class="lede">
-					Hit a step’s mastery target and the next one opens. Pick a skill to watch the climb, or tap any step to see what it takes.
+					Hit a step’s mastery target and the next one opens. Too hard? Step back, and Ascend sets a
+					higher goal on the step before so you return stronger. Pick a skill to watch the climb, or tap
+					any step to see what it takes.
 				</p>
 			</div>
 			<SkillLadder />
@@ -201,7 +206,7 @@
 			</ul>
 			<div class="demos">
 				<div class="demos-copy">
-					<h3>106 exercises, every one demonstrated.</h3>
+					<h3>133 exercises, every one demonstrated.</h3>
 					<p>Each has a looping animation, numbered steps, form cues and precautions, so you always know what good looks like.</p>
 				</div>
 				<ul>

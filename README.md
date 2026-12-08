@@ -104,7 +104,7 @@ regions that require one.
 - `src/lib/figure.ts` and `src/lib/moves.ts` are ports of `figure.dart` and `move_library.dart`, so
   the hero athlete and demo tiles use the app's own proportions and keyframes.
 - `src/lib/stress.ts` is a port of `fatigue_analyzer.dart` and `skill_slot_rules.dart`.
-- The counts on the page (17 skills, 106 exercises, 18 programs) and the rules (6 weeks, 2 hours, 3
+- The counts on the page (25 skills, 133 exercises, 18 programs, 28 achievements) and the rules (6 weeks, 2 hours, 3
   skills, +10%) come from the app's code. Update them if those change.
 - `static/screens/` holds real app screenshots taken with sample training data.
   `Phone.svelte` draws its own status bar, so keep them 390 × 844 with no status bar in the image.

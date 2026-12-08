@@ -728,6 +728,119 @@ export const stepsByTrack: Record<string, Step[]> = {
 			"prep": true
 		}
 	],
+	"typewriter_pullup": [
+		{
+			"name": "Wide-Grip Pull-up",
+			"level": "intermediate",
+			"hold": false,
+			"target": 10,
+			"summary": "Pull-up with hands about twice shoulder-width — the grip typewriters are done from.",
+			"cues": [
+				"Chest to the bar",
+				"Elbows drive down and back",
+				"Full hang every rep"
+			],
+			"stress": {
+				"elbows": 2,
+				"shoulders": 2,
+				"bicepsTendon": 1
+			},
+			"prep": false
+		},
+		{
+			"name": "Partial Typewriter",
+			"level": "advanced",
+			"hold": false,
+			"target": 6,
+			"summary": "At the top of a wide pull-up, slide halfway toward each hand and back. Each side counts as one rep.",
+			"cues": [
+				"Chin stays above the bar",
+				"Slow, level slide",
+				"Lower under control when you lose height"
+			],
+			"stress": {
+				"elbows": 3,
+				"bicepsTendon": 2,
+				"shoulders": 2
+			},
+			"prep": true
+		},
+		{
+			"name": "Typewriter Pull-up",
+			"level": "elite",
+			"hold": false,
+			"target": 4,
+			"summary": "Pull to one hand, slide across at the top to the other. Each pass is one rep.",
+			"cues": [
+				"Chin stays above the bar while sliding",
+				"Wide grip",
+				"Slow and level"
+			],
+			"stress": {
+				"elbows": 3,
+				"bicepsTendon": 2,
+				"shoulders": 2
+			},
+			"prep": true
+		}
+	],
+	"l_sit_pullup": [
+		{
+			"name": "L-Hang",
+			"level": "intermediate",
+			"hold": true,
+			"target": 20,
+			"summary": "Hang from the bar with straight legs held horizontal.",
+			"cues": [
+				"Shoulders active",
+				"Legs level and locked",
+				"No swing"
+			],
+			"stress": {
+				"core": 2,
+				"shoulders": 1
+			},
+			"prep": false
+		},
+		{
+			"name": "Tuck Pull-up",
+			"level": "intermediate",
+			"hold": false,
+			"target": 8,
+			"summary": "Strict pull-ups holding your knees up at hip height.",
+			"cues": [
+				"Knees stay up the whole set",
+				"Chin over the bar",
+				"No kipping"
+			],
+			"stress": {
+				"elbows": 2,
+				"bicepsTendon": 1,
+				"shoulders": 1,
+				"core": 2
+			},
+			"prep": false
+		},
+		{
+			"name": "L-Sit Pull-up",
+			"level": "advanced",
+			"hold": false,
+			"target": 6,
+			"summary": "Strict pull-ups holding the legs horizontal — kills momentum and trains compression.",
+			"cues": [
+				"Legs locked and level",
+				"No swing",
+				"Chin over the bar"
+			],
+			"stress": {
+				"elbows": 2,
+				"bicepsTendon": 1,
+				"shoulders": 1,
+				"core": 2
+			},
+			"prep": true
+		}
+	],
 	"l_sit": [
 		{
 			"name": "Hollow Body Hold",
@@ -877,6 +990,304 @@ export const stepsByTrack: Record<string, Step[]> = {
 				"Reach arms forward",
 				"Control the bottom",
 				"Drive through the whole foot"
+			],
+			"stress": {
+				"knees": 3,
+				"lowerBack": 1
+			},
+			"prep": true
+		}
+	],
+	"dragon_flag": [
+		{
+			"name": "Lying Leg Raise",
+			"level": "foundation",
+			"hold": false,
+			"target": 15,
+			"summary": "On your back, raise straight legs to vertical and lower them without the lower back lifting.",
+			"cues": [
+				"Lower back pressed into the floor",
+				"Legs straight and together",
+				"Lower for 3 seconds"
+			],
+			"stress": {
+				"core": 2,
+				"lowerBack": 1
+			},
+			"prep": false
+		},
+		{
+			"name": "Tuck Dragon Flag",
+			"level": "intermediate",
+			"hold": true,
+			"target": 15,
+			"summary": "Gripping a bench behind your head, hold your body up on your shoulders with knees tucked.",
+			"cues": [
+				"Weight on the upper back, not the neck",
+				"Hips extended — don't pike",
+				"Ribs pulled down"
+			],
+			"stress": {
+				"core": 3,
+				"lowerBack": 2,
+				"shoulders": 1
+			},
+			"prep": true
+		},
+		{
+			"name": "Straddle Dragon Flag",
+			"level": "advanced",
+			"hold": true,
+			"target": 10,
+			"summary": "The dragon flag hold with straight legs split wide to shorten the lever.",
+			"cues": [
+				"Straight line from shoulders to hips",
+				"Legs wide and locked",
+				"Squeeze the bench hard"
+			],
+			"stress": {
+				"core": 3,
+				"lowerBack": 2,
+				"shoulders": 2
+			},
+			"prep": true
+		},
+		{
+			"name": "Dragon Flag Negative",
+			"level": "advanced",
+			"hold": false,
+			"target": 6,
+			"summary": "From vertical on your shoulders, lower your straight body slowly to just above the bench.",
+			"cues": [
+				"5-second lowering",
+				"Body rigid — hinge only at the shoulders",
+				"Stop when the line breaks"
+			],
+			"stress": {
+				"core": 3,
+				"lowerBack": 2,
+				"shoulders": 2
+			},
+			"prep": true
+		},
+		{
+			"name": "Dragon Flag",
+			"level": "elite",
+			"hold": false,
+			"target": 5,
+			"summary": "Lower and raise a rigid, straight body pivoting on your shoulders.",
+			"cues": [
+				"Never let the hips sag or pike",
+				"Control both directions",
+				"Exhale on the way up"
+			],
+			"stress": {
+				"core": 3,
+				"lowerBack": 3,
+				"shoulders": 2
+			},
+			"prep": true
+		}
+	],
+	"toes_to_bar": [
+		{
+			"name": "Hanging Knee Raise",
+			"level": "foundation",
+			"hold": false,
+			"target": 12,
+			"summary": "From a dead hang, bring your knees up to hip height without swinging.",
+			"cues": [
+				"Shoulders active, not shrugged",
+				"Tilt the pelvis up at the top",
+				"Lower slowly"
+			],
+			"stress": {
+				"core": 2,
+				"shoulders": 1
+			},
+			"prep": false
+		},
+		{
+			"name": "Hanging Leg Raise",
+			"level": "intermediate",
+			"hold": false,
+			"target": 10,
+			"summary": "From a dead hang, raise straight legs to horizontal without swinging.",
+			"cues": [
+				"Shoulders active",
+				"Legs straight and together",
+				"Lower slowly"
+			],
+			"stress": {
+				"core": 2,
+				"shoulders": 1
+			},
+			"prep": false
+		},
+		{
+			"name": "Toes-to-Bar",
+			"level": "advanced",
+			"hold": false,
+			"target": 10,
+			"summary": "Strict hanging pike: lift straight legs until your toes touch the bar.",
+			"cues": [
+				"Press the bar down toward your hips",
+				"Legs straight",
+				"No kip — strict reps only"
+			],
+			"stress": {
+				"core": 3,
+				"shoulders": 2
+			},
+			"prep": true
+		},
+		{
+			"name": "Windshield Wiper",
+			"level": "elite",
+			"hold": false,
+			"target": 6,
+			"summary": "Hanging with legs raised to the bar, sweep them side to side. Each side counts as one rep.",
+			"cues": [
+				"Legs stay near the bar",
+				"Rotate from the hips, not by swinging",
+				"Pause in the centre"
+			],
+			"stress": {
+				"core": 3,
+				"shoulders": 2,
+				"lowerBack": 1
+			},
+			"prep": true
+		}
+	],
+	"shrimp_squat": [
+		{
+			"name": "Assisted Shrimp Squat",
+			"level": "foundation",
+			"hold": false,
+			"target": 10,
+			"summary": "Shrimp squat holding a pole or door frame for balance. Reps per leg.",
+			"cues": [
+				"Use the support for balance, not to pull",
+				"Back knee touches softly",
+				"Front heel stays down"
+			],
+			"stress": {
+				"knees": 2
+			},
+			"prep": false
+		},
+		{
+			"name": "Beginner Shrimp Squat",
+			"level": "intermediate",
+			"hold": false,
+			"target": 8,
+			"summary": "Free-standing shrimp squat with the back toes allowed to touch down beside the knee. Reps per leg.",
+			"cues": [
+				"Arms forward to counterbalance",
+				"Knee and toes land together",
+				"Drive up through the whole front foot"
+			],
+			"stress": {
+				"knees": 2
+			},
+			"prep": false
+		},
+		{
+			"name": "Shrimp Squat",
+			"level": "advanced",
+			"hold": false,
+			"target": 6,
+			"summary": "Single-leg squat with the free foot held behind you; lower until that knee touches. Reps per leg.",
+			"cues": [
+				"Knee touches softly",
+				"Lean the chest forward",
+				"Drive through the front foot"
+			],
+			"stress": {
+				"knees": 3
+			},
+			"prep": true
+		},
+		{
+			"name": "Advanced Shrimp Squat",
+			"level": "elite",
+			"hold": false,
+			"target": 5,
+			"summary": "Hold the back foot with both hands behind you and lower until the knee touches. Reps per leg.",
+			"cues": [
+				"Chest leans forward to balance",
+				"Only the knee touches",
+				"Slow 3-second lowering"
+			],
+			"stress": {
+				"knees": 3
+			},
+			"prep": true
+		}
+	],
+	"nordic_curl": [
+		{
+			"name": "Single-Leg Glute Bridge",
+			"level": "foundation",
+			"hold": false,
+			"target": 15,
+			"summary": "On your back with one foot planted, drive the hips up while the other leg stays extended. Reps per leg.",
+			"cues": [
+				"Push through the heel",
+				"Hips level — don't let one side drop",
+				"Squeeze the glute at the top"
+			],
+			"stress": {
+				"lowerBack": 1,
+				"knees": 1
+			},
+			"prep": false
+		},
+		{
+			"name": "Slider Leg Curl",
+			"level": "intermediate",
+			"hold": false,
+			"target": 12,
+			"summary": "Hips bridged, heels on sliders or a towel; curl the heels in and slide them back out.",
+			"cues": [
+				"Keep the hips up the whole set",
+				"Slow on the way out",
+				"Heels, not toes, on the sliders"
+			],
+			"stress": {
+				"knees": 1,
+				"lowerBack": 1
+			},
+			"prep": false
+		},
+		{
+			"name": "Nordic Negative",
+			"level": "advanced",
+			"hold": false,
+			"target": 6,
+			"summary": "Kneeling with the ankles anchored, lower your straight body toward the floor as slowly as you can.",
+			"cues": [
+				"Straight line from knees to head",
+				"Fight for every inch",
+				"Catch yourself with your hands"
+			],
+			"stress": {
+				"knees": 2,
+				"lowerBack": 1
+			},
+			"prep": true
+		},
+		{
+			"name": "Nordic Curl",
+			"level": "elite",
+			"hold": false,
+			"target": 5,
+			"summary": "Lower all the way and pull yourself back up with the hamstrings alone.",
+			"cues": [
+				"Hips stay extended",
+				"No push-off at the bottom",
+				"Full range both ways"
 			],
 			"stress": {
 				"knees": 3,
@@ -1425,6 +1836,160 @@ export const stepsByTrack: Record<string, Step[]> = {
 				"elbows": 3,
 				"core": 3,
 				"bicepsTendon": 2
+			},
+			"prep": true
+		}
+	],
+	"elbow_lever": [
+		{
+			"name": "Crow Pose",
+			"level": "foundation",
+			"hold": true,
+			"target": 30,
+			"summary": "Hands on the floor, knees resting on bent arms, balance with your feet off the ground.",
+			"cues": [
+				"Fingers spread, grip the floor",
+				"Lean forward until the feet float",
+				"Look ahead, not down"
+			],
+			"stress": {
+				"wrists": 2,
+				"anteriorDelts": 1,
+				"core": 1
+			},
+			"prep": false
+		},
+		{
+			"name": "Elbow Lever Lean",
+			"level": "intermediate",
+			"hold": true,
+			"target": 20,
+			"summary": "Elbows dug into the hips, feet still on the floor, lean your weight onto your hands.",
+			"cues": [
+				"Fingers turned out or back",
+				"Elbows on the hip bones",
+				"Shift weight forward slowly"
+			],
+			"stress": {
+				"wrists": 3,
+				"elbows": 1,
+				"core": 1
+			},
+			"prep": true
+		},
+		{
+			"name": "Tuck Elbow Lever",
+			"level": "intermediate",
+			"hold": true,
+			"target": 15,
+			"summary": "Balanced on your elbows with the knees tucked and feet off the floor.",
+			"cues": [
+				"Head and hips level",
+				"Elbows stay locked into the hips",
+				"Breathe — don't brace forever"
+			],
+			"stress": {
+				"wrists": 3,
+				"elbows": 2,
+				"core": 2
+			},
+			"prep": true
+		},
+		{
+			"name": "Elbow Lever",
+			"level": "advanced",
+			"hold": true,
+			"target": 20,
+			"summary": "Body straight and horizontal, balanced on your hands with the elbows in your hips.",
+			"cues": [
+				"Straight line from head to heels",
+				"Squeeze glutes and legs together",
+				"Small balance shifts at the wrists"
+			],
+			"stress": {
+				"wrists": 3,
+				"elbows": 2,
+				"core": 2,
+				"lowerBack": 1
+			},
+			"prep": true
+		}
+	],
+	"ninety_degree_hold": [
+		{
+			"name": "Wall-Supported 90° Hold",
+			"level": "advanced",
+			"hold": true,
+			"target": 10,
+			"summary": "Bent-arm 90° hold with your feet resting on a wall behind you to take some of the weight.",
+			"cues": [
+				"Upper arms parallel to the floor",
+				"Lean forward over the hands",
+				"Feet only lightly on the wall"
+			],
+			"stress": {
+				"wrists": 3,
+				"anteriorDelts": 3,
+				"elbows": 2,
+				"shoulders": 2
+			},
+			"prep": true
+		},
+		{
+			"name": "Tuck 90° Hold",
+			"level": "advanced",
+			"hold": true,
+			"target": 8,
+			"summary": "Bent-arm hold at 90° elbows with knees tucked — the bottom of a handstand push-up, held.",
+			"cues": [
+				"Elbows point straight back",
+				"Hips level with shoulders",
+				"Knees pulled to the chest"
+			],
+			"stress": {
+				"wrists": 3,
+				"anteriorDelts": 3,
+				"elbows": 3,
+				"shoulders": 2
+			},
+			"prep": true
+		},
+		{
+			"name": "Straddle 90° Hold",
+			"level": "elite",
+			"hold": true,
+			"target": 6,
+			"summary": "The 90° hold with straight legs split wide.",
+			"cues": [
+				"Body horizontal",
+				"Legs wide and locked",
+				"Push the floor away"
+			],
+			"stress": {
+				"wrists": 3,
+				"anteriorDelts": 3,
+				"elbows": 3,
+				"shoulders": 3
+			},
+			"prep": true
+		},
+		{
+			"name": "90° Hold",
+			"level": "elite",
+			"hold": true,
+			"target": 5,
+			"summary": "Straight body held horizontal on bent arms, elbows at 90°.",
+			"cues": [
+				"Legs together, body straight",
+				"Elbows tucked into the sides",
+				"Never hold to failure"
+			],
+			"stress": {
+				"wrists": 3,
+				"anteriorDelts": 3,
+				"elbows": 3,
+				"shoulders": 3,
+				"lowerBack": 1
 			},
 			"prep": true
 		}
